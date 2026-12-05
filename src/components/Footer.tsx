@@ -92,20 +92,17 @@ export function Footer({
               {content.footer.officeTitle}
             </div>
             <p className="text-slate-400">{content.footer.address}</p>
-            <p className="font-mono text-slate-300 tabular-nums">
-              <a
-                href="tel:+996353551480"
-                className="hover:text-white transition-colors"
-              >
-                +996 (3535) 5-14-80
-              </a>
+            <p className="font-mono text-slate-300 tabular-nums space-x-3">
+              <a href="https://wa.me/996772244459" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors whitespace-nowrap">WhatsApp +996 772 244 459</a>
+              <br />
+              <a href="https://wa.me/996708501411" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors whitespace-nowrap">WhatsApp +996 708 501 411</a>
             </p>
-            <p className="text-slate-300">
+            <p className="text-slate-300 break-all">
               <a
-                href="mailto:info@kochkorbusiness.kg"
+                href="mailto:kochkorbusinnesassociation@gmail.com"
                 className="hover:text-white transition-colors"
               >
-                info@kochkorbusiness.kg
+                kochkorbusinnesassociation@gmail.com
               </a>
             </p>
             <p className="text-xs text-slate-500 pt-1">

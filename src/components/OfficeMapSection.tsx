@@ -12,7 +12,7 @@ import {
   useMap,
   useMapsLibrary,
 } from '@vis.gl/react-google-maps';
-import { Clock, ExternalLink, MapPin, Navigation, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Mail, MapPin, Navigation, Phone } from 'lucide-react';
 import { Language, LocalizedContent } from '../data/associationData';
 
 interface OfficeMapSectionProps {
@@ -292,12 +292,18 @@ export function OfficeMapSection({
                     <div className="text-xs font-medium text-slate-500">
                       {content.locationSection.phoneLabel}
                     </div>
-                    <a
-                      href="tel:+996353551480"
-                      className="font-mono font-medium text-slate-900 hover:text-blue-800 tabular-nums"
-                    >
-                      +996 (3535) 5-14-80
-                    </a>
+                    <div className="flex flex-col gap-0.5">
+                      <a href="https://wa.me/996772244459" target="_blank" rel="noopener noreferrer" className="font-mono font-medium text-slate-900 hover:text-blue-800 tabular-nums whitespace-nowrap">+996 772 244 459</a>
+                      <a href="https://wa.me/996708501411" target="_blank" rel="noopener noreferrer" className="font-mono font-medium text-slate-900 hover:text-blue-800 tabular-nums whitespace-nowrap">+996 708 501 411</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Mail className="w-4 h-4 text-blue-800 shrink-0 mt-1" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <div className="text-xs font-medium text-slate-500">Email</div>
+                    <a href="mailto:kochkorbusinnesassociation@gmail.com" className="font-medium text-slate-900 hover:text-blue-800 break-all">kochkorbusinnesassociation@gmail.com</a>
                   </div>
                 </div>
               </div>
@@ -339,6 +345,15 @@ export function OfficeMapSection({
                   <p className="text-xs text-slate-500 max-w-sm">
                     {content.locationSection.noKeyText}
                   </p>
+                  <a
+                    href={mapsExternalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-blue-800 border border-slate-300 bg-white rounded-lg hover:border-blue-800"
+                  >
+                    <span>{content.locationSection.openInMapsBtn}</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
                 </div>
               ) : mapError ? (
                 <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center text-sm text-slate-600 space-y-3">
