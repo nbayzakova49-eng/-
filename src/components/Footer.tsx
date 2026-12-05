@@ -22,8 +22,11 @@ export function Footer({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
           <div className="md:col-span-5 space-y-4">
-            <div className="text-lg font-bold tracking-tight text-white">
-              {content.brandFull}
+            <div className="flex items-center gap-3 text-lg font-bold tracking-tight text-white">
+              <span className="inline-flex items-center justify-center bg-white rounded-lg p-1.5 shrink-0">
+                <img src="/logo.webp" alt="" width="56" height="36" className="h-9 w-auto" />
+              </span>
+              <span>{content.brandFull}</span>
             </div>
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
               {content.footer.description}

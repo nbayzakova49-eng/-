@@ -24,9 +24,10 @@ export function Header({ content, onOpenMembershipModal }: HeaderProps) {
         {/* Zone 1: Single-line brand wordmark */}
         <a
           href="#"
-          className="text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-800"
+          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-800"
         >
-          {content.brandShort}
+          <img src="/logo.webp" alt="" width="62" height="40" className="h-10 w-auto shrink-0" />
+          <span>{content.brandShort}</span>
         </a>
 
         {/* Zone 2: 4 concise single-line navigation links */}
