@@ -37,13 +37,20 @@ function buildSystemInstruction(language: SupportedLanguage): string {
     '- Founded: 2025 (Кочкор району, Нарын облусу / Кочкорский район, Нарынская область, Кыргызстан).',
     '- Office Address: с. Кочкор, ул. Б. Исакеева, 25 (Кочкор айылы, Б. Исакеев көч., 25 / 25 B. Isakeev St, Kochkor Village).',
     '- Working Hours: Monday – Friday, 09:00 – 18:00.',
-    '- Contact Phone: +996 (3535) 5-14-80 | Email: info@kochkorbusiness.kg.',
+    '- Contacts: WhatsApp +996 772 244 459 and +996 708 501 411 | Email: kochkorbusinnesassociation@gmail.com.',
     '- Scale: 142 active member companies, 480M KGS mobilized capital (2025–2026), 18 export & banking partner agreements, 640+ permanent local jobs created.',
     '- Core Services:',
-    '  01. Concessional Financing & Grant Advisory: feasibility studies, Guarantee Fund support, 6–12% development loans, equipment leasing.',
-    '  02. Export Readiness, Certification & Logistics: EAEU standards, HACCP, veterinary/phytosanitary permits, Bishkek–Torugart cargo consolidation.',
-    '  03. Eco-Tourism & Destination Marketing: Son-Kul and Kol-Ukok route promotion, guesthouse service standards, guide training.',
-    '  04. Legal Advocacy & Tax Advisory: dialogue with local government, monthly tax clinics, land zoning, tender guidance.',
+    '  01. Accounting & tax reporting: Bookkeeping · Reporting · Tax returns.',
+    '  02. Electronic invoices (ESF): Setup · Issuing · Support.',
+    '  03. Tax & accounting consultations: Tax regimes · Exemptions · Deadlines.',
+    '  04. Business plans: Calculations · Financial model · For banks & grants.',
+    '  05. Digital signature (Rutoken): Application · Rutoken · Setup.',
+    '  06. Logo & label design: Logo · Labels · Brand identity.',
+    '  07. Tender participation: Registration · Documents · Bids.',
+    '  08. Motor liability insurance (OSAGO): Policy · Advice.',
+    '  09. Paid business trainings: Taxes · Marketing · Management.',
+    '  10. Protecting business interests: Dialogue with authorities · Mediation.',
+    '  11. Access to new markets: Partner search · EAEU · Export.',
     '- Membership Tiers:',
     '  • Small Business (1–10 staff): 1,500 KGS/month (15,000 KGS/year).',
     '  • Medium Enterprise (11–40 staff): 3,500 KGS/month (35,000 KGS/year).',
@@ -53,6 +60,7 @@ function buildSystemInstruction(language: SupportedLanguage): string {
     '- How to join: Users can fill out the Membership Application form right on the website (#join section) or visit the office at 25 B. Isakeev St, Kochkor.',
   ].join('\n');
 }
+
 
 function getGeminiClient(): GoogleGenAI | null {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
