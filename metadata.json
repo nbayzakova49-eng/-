@@ -1,0 +1,6 @@
+{
+  "name": "Кочкор Бизнес Ассоциациясы",
+  "description": "Кочкор районунун ишкерлерин бириктирген, инвестиция тарткан жана экспорттук мүмкүнчүлүктөрдү ачкан расмий бизнес аянтчасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
