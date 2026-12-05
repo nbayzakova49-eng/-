@@ -386,12 +386,12 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
       addressValue: 'Кочкор айылы, Б. Исакеев көч., 25',
       hoursLabel: 'Иш убактысы',
       hoursValue: 'Дүйшөмбү – Жума, 09:00 – 18:00',
-      phoneLabel: 'Телефон',
+      phoneLabel: 'WhatsApp',
       openInMapsBtn: 'Google Картадан ачуу',
       recenterBtn: 'Кеңсени көрсөтүү',
       loadingText: 'Карта жүктөлүүдө...',
       errorText: 'Картаны жүктөө мүмкүн болгон жок. Интернет байланышын текшериңиз.',
-      noKeyText: 'Картаны көрсөтүү үчүн Google Maps API ачкычы талап кылынат.',
+      noKeyText: 'Кеңсенин так жайгашкан жерин жана маршрутту Google Картадан ачыңыз.',
       markerTitle: 'Кочкор Бизнес Ассоциациясы · Б. Исакеев көч., 25',
     },
     impactStats: [
@@ -402,40 +402,103 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
     ],
     services: [
       {
-        id: 'finance',
+        id: "accounting",
         number: '01.',
-        title: 'Жеңилдетилген каржылоо жана гранттык коштоо',
+        title: "Бухгалтердик эсеп жана салык отчеттуулугу",
         summary:
-          'Ишкерлердин бизнес-пландарын банктык стандартка ылайык иштеп чыгып, Кепилдик фонду жана өнөктөш банктар аркылуу 6–12% чендеги өнүктүрүү насыяларын алууга түз көмөк көрсөтөбүз.',
-        deliverable: 'ТЭН даярдоо · Кепилдик алуу · Лизинг',
+          "Ишканаңыздын бухгалтериясын жүргүзүп, салык жана статистикалык отчетторду өз убагында тапшырабыз, сиз болсо бизнесиңизди өнүктүрүүгө көңүл бурасыз.",
+        deliverable: "Эсеп жүргүзүү · Отчеттор · Декларация тапшыруу",
         span: 'wide',
       },
       {
-        id: 'export',
+        id: "esf",
         number: '02.',
-        title: 'Экспорт, сертификация жана логистика',
+        title: "Электрондук эсеп-фактуралар (ЭЭФ)",
         summary:
-          'Айыл чарба продукциясын ЕАЭБ жана эл аралык талаптарга ылайык таңгактоо, фитосанитардык жана ветеринардык сертификаттарды ыкчам алуу, Бишкек–Торугарт багытында консолидация.',
-        deliverable: 'HACCP коштоо · Таңгак дизайны · Бажы',
+          "ЭЭФ системасына туташтырып, электрондук эсеп-фактураларды салык кызматынын талаптарына ылайык жазып, коштоп турабыз.",
+        deliverable: "Туташтыруу · Жазып берүү · Коштоо",
         span: 'narrow',
       },
       {
-        id: 'tourism',
+        id: "tax-consult",
         number: '03.',
-        title: 'Экотуризм жана аймактык маркетинг',
+        title: "Салык жана бухгалтердик эсеп боюнча кеңештер",
         summary:
-          'Соң-Көл, Көл-Үкөк жана Кочкордун тарыхый маршруттарын эл аралык туроператорлордун каталогуна киргизип, конок үйлөрүн тейлөө стандарттарына окутабыз.',
-        deliverable: 'Санарип карта · Брондоо · Гиддерди окутуу',
+          "Салык режимдери, жеңилдиктер, салык төлөөнүн мөөнөттөрү жана тартиби боюнча суроолоруңузга жооп берип, айып пулдардан сактанууга жардам беребиз.",
+        deliverable: "Салык режимдери · Жеңилдиктер · Мөөнөттөр",
         span: 'narrow',
       },
       {
-        id: 'legal',
+        id: "business-plan",
         number: '04.',
-        title: 'Укуктук коргоо жана салыктык кеңеш берүү',
+        title: "Бизнес-пландарды иштеп чыгуу",
         summary:
-          'Жергиликтүү бийлик менен ачык диалог аянтчасын камсыздап, салык отчеттуулугу, жер тилкелерин трансформациялоо жана мамлекеттик тендерлерге катышуу боюнча акысыз юридикалык кеңеш беребиз.',
-        deliverable: 'Ай сайынкы аудит · Тендер коштоо · Медиация',
-        span: 'wide',
+          "Насыя, грант алуу жана инвесторлорду тартуу үчүн эсептөөлөрү жана каржылык модели менен бизнес-пландарды даярдайбыз.",
+        deliverable: "Эсептөөлөр · Каржылык модель · Банк жана грант үчүн",
+        span: 'narrow',
+      },
+      {
+        id: "ecp",
+        number: '05.',
+        title: "ЭСК берүү (Рутокен)",
+        summary:
+          "Салык кызматы, банктар жана мамлекеттик порталдар менен иштөө үчүн Рутокен ташыгычындагы электрондук санариптик кол тамганы тариздөөгө жардам беребиз.",
+        deliverable: "Тариздөө · Рутокен · Орнотуу",
+        span: 'narrow',
+      },
+      {
+        id: "design",
+        number: '06.',
+        title: "Логотип жана этикетка дизайны",
+        summary:
+          "Продукцияңыз текчеде жана рынокто айырмаланып турушу үчүн логотип, фирмалык стиль жана этикеткаларды иштеп чыгабыз.",
+        deliverable: "Логотип · Этикетка · Фирмалык стиль",
+        span: 'narrow',
+      },
+      {
+        id: "tenders",
+        number: '07.',
+        title: "Тендерлерге катышуу",
+        summary:
+          "Мамлекеттик сатып алууларга катышууну коштойбуз: порталда каттоо, документтерди жана тендердик арыздарды даярдоо.",
+        deliverable: "Каттоо · Документтер · Арыздар",
+        span: 'narrow',
+      },
+      {
+        id: "osago",
+        number: '08.',
+        title: "ОСАГО",
+        summary:
+          "Автоунаа ээлеринин жарандык жоопкерчилигин милдеттүү камсыздандырууну тез жана ашыкча убара жок тариздейбиз.",
+        deliverable: "Полис тариздөө · Кеңеш",
+        span: 'narrow',
+      },
+      {
+        id: "trainings",
+        number: '09.',
+        title: "Акылуу бизнес-тренингдер",
+        summary:
+          "Райондун ишкерлери үчүн бухгалтерия, салык, маркетинг жана бизнести башкаруу боюнча практикалык тренингдерди өткөрөбүз.",
+        deliverable: "Салык · Маркетинг · Башкаруу",
+        span: 'narrow',
+      },
+      {
+        id: "advocacy",
+        number: '10.',
+        title: "Ишкерлердин кызыкчылыгын коргоо",
+        summary:
+          "Жергиликтүү бийлик жана мамлекеттик органдар менен диалогдо бизнестин кызыкчылыгын коргоп, талаштуу маселелерди чечүүгө жардам беребиз.",
+        deliverable: "Бийлик менен диалог · Медиация",
+        span: 'narrow',
+      },
+      {
+        id: "markets",
+        number: '11.',
+        title: "Жаңы рынокторго чыгуу",
+        summary:
+          "Сатып алуучуларды жана өнөктөштөрдү табууга, Бишкек, ЕАЭБ жана башка өлкөлөрдүн рынокторуна чыгууга, продукцияны экспортко даярдоого жардам беребиз.",
+        deliverable: "Өнөктөш издөө · ЕАЭБ · Экспорт",
+        span: 'narrow',
       },
     ],
     caseStudies: [
@@ -866,12 +929,12 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
       addressValue: 'с. Кочкор, ул. Б. Исакеева, 25',
       hoursLabel: 'График работы',
       hoursValue: 'Понедельник – Пятница, 09:00 – 18:00',
-      phoneLabel: 'Телефон',
+      phoneLabel: 'WhatsApp',
       openInMapsBtn: 'Открыть в Google Картах',
       recenterBtn: 'Показать офис',
       loadingText: 'Загрузка карты...',
       errorText: 'Не удалось загрузить данные карты. Проверьте подключение к сети.',
-      noKeyText: 'Для отображения карты требуется ключ Google Maps Platform.',
+      noKeyText: 'Точное расположение офиса и маршрут откройте в Google Картах.',
       markerTitle: 'Бизнес-ассоциация Кочкор · ул. Б. Исакеева, 25',
     },
     impactStats: [
@@ -882,40 +945,103 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
     ],
     services: [
       {
-        id: 'finance',
+        id: "accounting",
         number: '01.',
-        title: 'Льготное финансирование и грантовое сопровождение',
+        title: "Бухгалтерский учёт и налоговая отчётность",
         summary:
-          'Разрабатываем бизнес-планы по банковским стандартам и сопровождаем получение кредитов развития под 6–12% через Гарантийный фонд и банки-партнеры.',
-        deliverable: 'ТЭО и бизнес-план · Гарантии · Лизинг',
+          "Ведём бухгалтерию вашего предприятия и вовремя сдаём налоговую и статистическую отчётность, чтобы вы могли сосредоточиться на развитии бизнеса.",
+        deliverable: "Ведение учёта · Отчётность · Сдача деклараций",
         span: 'wide',
       },
       {
-        id: 'export',
+        id: "esf",
         number: '02.',
-        title: 'Экспорт, сертификация и логистика',
+        title: "Электронные счета-фактуры (ЭСФ)",
         summary:
-          'Упаковка сельхозпродукции под стандарты ЕАЭС и международных сетей, оперативное получение фитосанитарных и ветеринарных сертификатов, консолидация грузов Бишкек–Торугарт.',
-        deliverable: 'Внедрение HACCP · Дизайн упаковки · Таможня',
+          "Подключаем к системе ЭСФ, выписываем и сопровождаем электронные счета-фактуры в соответствии с требованиями налоговой службы.",
+        deliverable: "Подключение · Выписка · Сопровождение",
         span: 'narrow',
       },
       {
-        id: 'tourism',
+        id: "tax-consult",
         number: '03.',
-        title: 'Экотуризм и продвижение региона',
+        title: "Консультации по налогам и бухучёту",
         summary:
-          'Включаем маршруты Сон-Куля, Кель-Укока и Кочкора в каталоги международных туроператоров и обучаем владельцев гостевых домов стандартам сервиса.',
-        deliverable: 'Цифровая карта · Бронирование · Обучение гидов',
+          "Отвечаем на вопросы о режимах налогообложения, льготах, сроках и порядке уплаты налогов, помогаем избежать штрафов.",
+        deliverable: "Налоговые режимы · Льготы · Сроки",
         span: 'narrow',
       },
       {
-        id: 'legal',
+        id: "business-plan",
         number: '04.',
-        title: 'Правовая защита и налоговый консалтинг',
+        title: "Разработка бизнес-планов",
         summary:
-          'Обеспечиваем прямой диалог с местными органами власти, проводим бесплатные консультации по налоговой отчетности, земельным вопросам и участию в госзакупках.',
-        deliverable: 'Ежемесячный аудит · Тендеры · Медиация',
-        span: 'wide',
+          "Готовим бизнес-планы для получения кредитов, грантов и привлечения инвесторов с расчётами и финансовой моделью.",
+        deliverable: "Расчёты · Финмодель · Для банков и грантов",
+        span: 'narrow',
+      },
+      {
+        id: "ecp",
+        number: '05.',
+        title: "Выдача ЭЦП (Рутокен)",
+        summary:
+          "Помогаем оформить электронную цифровую подпись на носителе Рутокен для работы с налоговой, банками и госпорталами.",
+        deliverable: "Оформление · Рутокен · Настройка",
+        span: 'narrow',
+      },
+      {
+        id: "design",
+        number: '06.',
+        title: "Логотипы и дизайн этикеток",
+        summary:
+          "Разрабатываем логотипы, фирменный стиль и этикетки для вашей продукции, чтобы она выделялась на полке и рынке.",
+        deliverable: "Логотип · Этикетка · Фирменный стиль",
+        span: 'narrow',
+      },
+      {
+        id: "tenders",
+        number: '07.',
+        title: "Участие в тендерах",
+        summary:
+          "Сопровождаем участие в государственных закупках: регистрация на портале, подготовка документов и тендерных заявок.",
+        deliverable: "Регистрация · Документы · Заявки",
+        span: 'narrow',
+      },
+      {
+        id: "osago",
+        number: '08.',
+        title: "ОСАГО",
+        summary:
+          "Оформляем обязательное страхование гражданской ответственности владельцев автотранспорта быстро и без лишних поездок.",
+        deliverable: "Оформление полиса · Консультация",
+        span: 'narrow',
+      },
+      {
+        id: "trainings",
+        number: '09.',
+        title: "Платные бизнес-тренинги",
+        summary:
+          "Проводим практические тренинги по бухгалтерии, налогам, маркетингу и управлению бизнесом для предпринимателей района.",
+        deliverable: "Налоги · Маркетинг · Управление",
+        span: 'narrow',
+      },
+      {
+        id: "advocacy",
+        number: '10.',
+        title: "Защита интересов предпринимателей",
+        summary:
+          "Представляем интересы бизнеса в диалоге с органами местной власти и государственными структурами, помогаем решать спорные вопросы.",
+        deliverable: "Диалог с властью · Медиация",
+        span: 'narrow',
+      },
+      {
+        id: "markets",
+        number: '11.',
+        title: "Выход на новые рынки",
+        summary:
+          "Помогаем найти покупателей и партнёров, выйти на рынки Бишкека, ЕАЭС и других стран, подготовить продукцию к экспорту.",
+        deliverable: "Поиск партнёров · ЕАЭС · Экспорт",
+        span: 'narrow',
       },
     ],
     caseStudies: [
@@ -1346,12 +1472,12 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
       addressValue: '25 B. Isakeev St, Kochkor Village',
       hoursLabel: 'Office Hours',
       hoursValue: 'Monday – Friday, 09:00 – 18:00',
-      phoneLabel: 'Phone',
+      phoneLabel: 'WhatsApp',
       openInMapsBtn: 'Open in Google Maps',
       recenterBtn: 'Center on Office',
       loadingText: 'Loading map...',
       errorText: 'Unable to load map data. Please check your network or API quota.',
-      noKeyText: 'Google Maps API key is required to display the interactive map.',
+      noKeyText: 'Open Google Maps for the exact office location and directions.',
       markerTitle: 'Kochkor Business Association · 25 B. Isakeev St',
     },
     impactStats: [
@@ -1362,40 +1488,103 @@ export const LOCALIZED_CONTENT: Record<Language, LocalizedContent> = {
     ],
     services: [
       {
-        id: 'finance',
+        id: "accounting",
         number: '01.',
-        title: 'Concessional Financing & Grant Advisory',
+        title: "Accounting & tax reporting",
         summary:
-          'We structure bank-grade feasibility studies and guide members through the State Guarantee Fund and partner banks to secure 6–12% development loans.',
-        deliverable: 'Feasibility Studies · Loan Guarantees · Leasing',
+          "We keep your company’s books and file tax and statistical reports on time, so you can focus on growing the business.",
+        deliverable: "Bookkeeping · Reporting · Tax returns",
         span: 'wide',
       },
       {
-        id: 'export',
+        id: "esf",
         number: '02.',
-        title: 'Export Readiness, Certification & Logistics',
+        title: "Electronic invoices (ESF)",
         summary:
-          'EAEU and international packaging compliance, expedited veterinary and phytosanitary permits, and consolidated freight along the Bishkek–Torugart corridor.',
-        deliverable: 'HACCP Compliance · Packaging · Customs',
+          "We connect you to the ESF system and issue and maintain electronic invoices in line with Tax Service requirements.",
+        deliverable: "Setup · Issuing · Support",
         span: 'narrow',
       },
       {
-        id: 'tourism',
+        id: "tax-consult",
         number: '03.',
-        title: 'Eco-Tourism & Destination Marketing',
+        title: "Tax & accounting consultations",
         summary:
-          'Positioning Son-Kul, Kol-Ukok, and Kochkor cultural routes in international tour catalogs while upgrading guesthouse hospitality standards.',
-        deliverable: 'Digital Route Map · Booking · Guide Training',
+          "Answers on tax regimes, exemptions, deadlines and payment procedures, helping you avoid penalties.",
+        deliverable: "Tax regimes · Exemptions · Deadlines",
         span: 'narrow',
       },
       {
-        id: 'legal',
+        id: "business-plan",
         number: '04.',
-        title: 'Legal Advocacy & Tax Advisory',
+        title: "Business plans",
         summary:
-          'Facilitating structured dialogue with local authorities alongside monthly complimentary consultations on tax filings, land zoning, and public tenders.',
-        deliverable: 'Monthly Tax Audit · Tender Support · Mediation',
-        span: 'wide',
+          "We prepare business plans with calculations and a financial model for loans, grants and investors.",
+        deliverable: "Calculations · Financial model · For banks & grants",
+        span: 'narrow',
+      },
+      {
+        id: "ecp",
+        number: '05.',
+        title: "Digital signature (Rutoken)",
+        summary:
+          "We help you obtain an electronic digital signature on a Rutoken device for working with the Tax Service, banks and government portals.",
+        deliverable: "Application · Rutoken · Setup",
+        span: 'narrow',
+      },
+      {
+        id: "design",
+        number: '06.',
+        title: "Logo & label design",
+        summary:
+          "We design logos, brand identity and product labels that make your goods stand out on the shelf and in the market.",
+        deliverable: "Logo · Labels · Brand identity",
+        span: 'narrow',
+      },
+      {
+        id: "tenders",
+        number: '07.',
+        title: "Tender participation",
+        summary:
+          "Support for public procurement: portal registration and preparation of documents and bids.",
+        deliverable: "Registration · Documents · Bids",
+        span: 'narrow',
+      },
+      {
+        id: "osago",
+        number: '08.',
+        title: "Motor liability insurance (OSAGO)",
+        summary:
+          "We arrange compulsory motor third-party liability insurance quickly and without extra trips.",
+        deliverable: "Policy · Advice",
+        span: 'narrow',
+      },
+      {
+        id: "trainings",
+        number: '09.',
+        title: "Paid business trainings",
+        summary:
+          "Practical trainings on accounting, taxes, marketing and business management for local entrepreneurs.",
+        deliverable: "Taxes · Marketing · Management",
+        span: 'narrow',
+      },
+      {
+        id: "advocacy",
+        number: '10.',
+        title: "Protecting business interests",
+        summary:
+          "We represent business in dialogue with local and state authorities and help resolve disputes.",
+        deliverable: "Dialogue with authorities · Mediation",
+        span: 'narrow',
+      },
+      {
+        id: "markets",
+        number: '11.',
+        title: "Access to new markets",
+        summary:
+          "We help you find buyers and partners, enter the markets of Bishkek, the EAEU and beyond, and prepare products for export.",
+        deliverable: "Partner search · EAEU · Export",
+        span: 'narrow',
       },
     ],
     caseStudies: [
